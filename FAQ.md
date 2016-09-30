@@ -7,6 +7,7 @@ Open vr_settings.xml and change `<ApplyShaders>` to `true`. This will make sure 
 ## The colors are too strong and blurred!
 
 A) Lower your effect settings in-game and apply them via <kbd>Ctrl</kbd>+<kbd>F5</kbd>
+
 B) Open vr_settings.xml and change `<ApplyShaders>` to `false`. This will make sure that no image effects are applied to the VR camera anymore.
 
 ## I don't get enough FPS!
@@ -26,6 +27,7 @@ vr_settings.xmlに`<ApplyShaders>`というタグがあって、これを`true`�
 ## 色が濃いんだけど、テキストも読みづらい
 
 A) エフェクトレベルを下げ、<kbd>Ctrl</kbd>+<kbd>F5</kbd>で反映させるといいかも
+
 B) vr_settings.xmlに`<ApplyShaders>`というタグがあって、これを`false`にすると全エフェクトが無効になる
 
 ## FPSが出ないんだけど
